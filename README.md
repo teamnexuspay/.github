@@ -8,7 +8,7 @@ A payment is credited within 60 seconds, or cancelled automatically — never st
 
 ## Demo
 - **Live demo (sender app):** http://k8s-default-sourceps-60f8647a33-f3ff9f7cf8a11031.elb.ap-southeast-2.amazonaws.com/
-  Sign in with `demo` / `demo` for demo mode, or `test` / `test` for mock mode.
+  Sign in with `test` / `test` for mock test. Contact team for demo.
 - **Demo video:** [add link]
 
 ## Supporting material
@@ -24,6 +24,8 @@ A payment is credited within 60 seconds, or cancelled automatically — never st
 | [source-ips-operator](https://github.com/teamnexuspay/source-ips-operator) | Source instant payment system |
 | [source-sap](https://github.com/teamnexuspay/source-sap) | Source settlement access provider |
 | [fxp](https://github.com/teamnexuspay/fxp) | FX provider: rates, quotes, payment notifications |
-| [destination-ips-operator](https://github.com/teamnexuspay/destination-ips-operator) | Destination instant payment system (simulates SAP and PSP) |
+| [destination-ips-operator](https://github.com/teamnexuspay/destination-ips-operator) | Destination instant payment system |
+| [destination-sap](https://github.com/teamnexuspay/destination-sap) | Destination settlement access provider: holds the FX providers' accounts and pays out |
+| [destination-psp](https://github.com/teamnexuspay/destination-psp) | Recipient's bank: checks the account and credits the recipient |
 
-Contact:
+Contact: [teamnexuspay@gmail.com](mailto:teamnexuspay@gmail.com)
