@@ -12,6 +12,7 @@ A payment is credited within 60 seconds, or cancelled automatically — never st
 - **Demo video:** [add link]
 
 ## Supporting material
+- **Teaser video:** [NexusPay — "Sixty Seconds"](https://youtu.be/-LVdPU99M3g)
 - **Digital poster:** [NexusPay poster](https://github.com/teamnexuspay/.github/blob/main/NexusPay-Poster.jpeg)
 - **Brochure:** [NexusPay Platform Overview (PDF)](https://github.com/teamnexuspay/.github/blob/main/NexusPay-Brochure.pdf)
 
