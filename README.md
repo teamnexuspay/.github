@@ -9,7 +9,7 @@ A payment is credited within 60 seconds, or cancelled automatically — never st
 ## Demo
 - **Live demo (sender app):** http://k8s-default-sourceps-60f8647a33-f3ff9f7cf8a11031.elb.ap-southeast-2.amazonaws.com/
   Sign in with `test` / `test` for mock test. Contact team for live end to end demo.
-- **Demo video:** [add link]
+- **Demo video:** [NexusPay — "Remittance Demo: Powered by NexusPay"](https://youtube.com/shorts/Di2mYvOuuVQ)
 
 ## Supporting material
 - **Teaser video:** [NexusPay — "Sixty Seconds"](https://youtu.be/-LVdPU99M3g)
