@@ -8,6 +8,7 @@
 - Sign in with `test` / `test` (mock mode) to walk through the full journey:
   Germany (EUR) → Singapore (SGD), recipient mobile `+65 8123 4567`, any 6-digit code to confirm.
 - The live end-to-end demo across all services is shown in our evaluation session.
+- **Demo video:** [NexusPay — "Remittance Demo: Powered by NexusPay"](https://youtube.com/shorts/Di2mYvOuuVQ)
 
 ## Teaser
 [NexusPay — "Sixty Seconds"](https://youtu.be/-LVdPU99M3g)
