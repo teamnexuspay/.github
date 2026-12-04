@@ -11,7 +11,7 @@
 
 ## Teaser
 [NexusPay — "Sixty Seconds"](https://youtu.be/-LVdPU99M3g)
-## Demo vide0o-
+## Demo video-
 [NexusPay — "Remittance Demo: Powered by NexusPay"](https://youtube.com/shorts/Di2mYvOuuVQ)
 
 Team BNS Workflow · [teamnexuspay@gmail.com](mailto:teamnexuspay@gmail.com)
